@@ -1,6 +1,6 @@
 {
   "name": "@mckabue/no-same-type-params",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "ESLint rule that disallows consecutive function parameters sharing the same type annotation. Encourages refactoring to object parameters.",
   "keywords": [
     "eslint",
@@ -56,6 +56,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@microsoft/api-extractor": "^7.59.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.4.0",
     "@typescript-eslint/parser": "^8.57.2",
