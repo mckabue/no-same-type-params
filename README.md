@@ -72,17 +72,6 @@ export default [
 ];
 ```
 
-### Legacy Config (.eslintrc)
-
-```json
-{
-  "plugins": ["@mckabue"],
-  "rules": {
-    "@mckabue/no-same-type-params": "warn"
-  }
-}
-```
-
 ## Examples
 
 ### ❌ Invalid (triggers warning)
@@ -150,7 +139,7 @@ Then run these from this package:
 | `npm run lint` | `eslint src` |
 | `npm run lint:fix` | `eslint src --fix` |
 | `npm run format` | `prettier --write` over `src`, the config files and `package.json` |
-| `npm run build` | `vite build` to `dist/index.cjs.js`, `dist/index.esm.js`, `dist/index.d.ts` |
+| `npm run build` | build `dist/index.cjs.js`, `dist/index.mjs` and their type files |
 | `npm run clean` | remove `dist` |
 
 Verify the exact payload a release would upload, without uploading it:
